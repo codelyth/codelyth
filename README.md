@@ -20,7 +20,7 @@ I'm passionate about software development, backend engineering, and AI/ML. I enj
 | 🏙️ **Municipal GIS Platform** | Multi-municipality case management system with REST APIs, RBAC, SLA tracking, audit logs, and geospatial features. Developed during my internship using AI-assisted workflows. 🔒*Private source code.* | C#, .NET, EF Core, PostgreSQL/PostGIS, Docker |
 | 🎓 **Erasmus Course Manager** *(WIP)* | Windows desktop course registration system with planned AI-powered face recognition and anti-spoofing. | C#, .NET, WinForms, LINQ, Python |
 | 🎙️ **HRAI** *(WIP)* | Multimodal emotion and speaker analysis project; currently developing the audio processing pipeline. | Python, FFmpeg, Librosa |
-| 🩸 **Track Diabetes** *(WIP)* | Mobile application for blood glucose tracking, record management, and reminders. | Flutter, Dart, Firebase |
+| 🩸 **Track Diabetes** | Mobile application for blood glucose tracking, record management, and reminders. | Flutter, Dart, Firebase |
 
 ## 🌱 Currently Exploring
 
